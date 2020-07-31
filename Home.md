@@ -1,4 +1,4 @@
-[Video1](doc/t_video6132067053521076539.mp4)
+[Video1](https://github.com/tong2984a/receipts/blob/master/doc/t_video6132067053521076539.mp4)
 ![Video2](doc/t_video6132067053521076540.mp4)
 The side info window is prepare for showing multiple dishes of the same restaurant.
 
