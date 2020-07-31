@@ -1,0 +1,14 @@
+The side info window is prepare for showing multiple dishes of the same restaurant.
+
+If the api works well then I will change the coordinate to the address.
+
+The searching function will be called after the restaurant input changed.
+
+It iterate all the restaurant in the database to find the restaurant with the same name.
+
+The restaurant found will show in blue icon with bouncing animation and hide other restaurants.
+
+If no restaurant is found, than show all restaurants.
+
+The searching function might be modify to use the place api.
+
